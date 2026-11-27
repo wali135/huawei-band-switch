@@ -1,0 +1,7 @@
+build/
+dist/
+android/release.jks
+test/java/out/
+__pycache__/
+node_modules/
+*.idsig
